@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="hero-eyebrow">Premium Fitness · Est. 2024</p>
+        <h1>Move with <em>Purpose</em><br>Train with Soul</h1>
+        <p class="hero-sub">Curated supplements, premium equipment, and elevated gym wear — for the athlete who lives intentionally.</p>
+        <a href="/Shop/Supplements" class="btn-primary">Shop Now</a>
+        <a href="/Home/About" class="btn-secondary">Our Story</a>
+    </div>
+</section>
+
+<div class="features-strip">
+    <div class="features-inner">
+        <div class="feature-item"><div class="feature-icon">🚚</div><h4>Free Shipping</h4><p>On all orders over €80</p></div>
+        <div class="feature-item"><div class="feature-icon">🌿</div><h4>Clean Ingredients</h4><p>No fillers, no compromise</p></div>
+        <div class="feature-item"><div class="feature-icon">↩️</div><h4>Easy Returns</h4><p>30-day hassle-free policy</p></div>
+        <div class="feature-item"><div class="feature-icon">💬</div><h4>Expert Support</h4><p>Real people, real advice</p></div>
+    </div>
+</div>
+
+<section class="section">
+    <p class="hero-eyebrow" style="text-align:center;margin-bottom:1rem">What we offer</p>
+    <h2 class="section-title">Shop by <em>Category</em></h2>
+    <p class="section-sub">Everything you need to train, recover, and show up.</p>
+    <div class="category-grid">
+        <a href="/Shop/Supplements" class="category-card">
+            <div class="category-img"><div class="category-img-placeholder">💊</div></div>
+            <div class="category-body"><h3>Supplements</h3><p>Protein, creatine, pre-workout, vitamins — carefully sourced for peak performance.</p><span class="category-link">Explore →</span></div>
+        </a>
+        <a href="/Shop/Equipment" class="category-card">
+            <div class="category-img"><div class="category-img-placeholder">🏋️</div></div>
+            <div class="category-body"><h3>Fitness Equipment</h3><p>Resistance bands, kettlebells, yoga mats, and more — your home gym, elevated.</p><span class="category-link">Explore →</span></div>
+        </a>
+        <a href="/Shop/Clothes" class="category-card">
+            <div class="category-img"><div class="category-img-placeholder">👕</div></div>
+            <div class="category-body"><h3>Gym Clothes</h3><p>Minimalist, breathable activewear that moves with you and looks effortlessly good.</p><span class="category-link">Explore →</span></div>
+        </a>
+    </div>
+</section>
+
+<section style="background:var(--beige);padding:5rem 2rem;text-align:center;">
+    <div style="max-width:680px;margin:0 auto">
+        <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.2rem)"><em>"Fitness is not a punishment.</em><br>It is the highest act of self-care."</h2>
+        <p style="color:var(--mocha);margin-top:2rem;font-size:1rem">At AuraFit, we believe your wellness journey should feel as good as the results.</p>
+        <a href="/Home/About" class="btn-primary" style="margin-top:2.5rem;display:inline-block">Learn More</a>
+    </div>
+</section>

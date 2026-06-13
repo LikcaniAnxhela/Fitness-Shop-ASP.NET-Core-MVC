@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — AuraFit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-logo">Aura<em>Fit</em></span>
+            <button class="sidebar-close" onclick="closeSidebar()">&#10005;</button>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="/" class="sidebar-link">Home</a></li>
+            <li><a href="/Home/About" class="sidebar-link">About</a></li>
+            <li class="sidebar-divider"></li>
+            <li class="sidebar-dropdown-item">
+                <button class="sidebar-link sidebar-dropdown-toggle" onclick="toggleShopDropdown()">
+                    Shop <span class="dropdown-arrow" id="shopArrow">&#9660;</span>
+                </button>
+                <ul class="sidebar-submenu" id="shopSubmenu">
+                    <li><a href="/Shop/Supplements" class="sidebar-sublink">Supplements</a></li>
+                    <li><a href="/Shop/Equipment" class="sidebar-sublink">Fitness Equipment</a></li>
+                    <li><a href="/Shop/Clothes" class="sidebar-sublink">Gym Clothes</a></li>
+                </ul>
+            </li>
+            <li class="sidebar-divider"></li>
+            <li><a href="/Account/Login" class="sidebar-link">Log In</a></li>
+            <li><a href="/Account/Register" class="sidebar-link">Sign Up</a></li>
+            <li class="sidebar-divider"></li>
+            <li>
+                <a href="/Shop/Cart" class="sidebar-link cart-link">
+                    🛒 My Cart <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="topbar">
+        <button class="hamburger" onclick="openSidebar()">
+            <span></span><span></span><span></span>
+        </button>
+        <a href="/" class="topbar-logo">Aura<em>Fit</em></a>
+        <a href="/Shop/Cart" class="topbar-cart">
+            🛒 <span class="cart-badge topbar-badge" id="cartBadgeTop">0</span>
+        </a>
+    </header>
+
+    <main class="main-content">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">Aura<em>Fit</em></span>
+                <p>Elevate your body. Nourish your soul.<br>Premium fitness for the intentional athlete.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="/Shop/Supplements">Supplements</a>
+                <a href="/Shop/Equipment">Equipment</a>
+                <a href="/Shop/Clothes">Gym Clothes</a>
+                <a href="/Home/About">About Us</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>📍 123 Wellness Avenue, Milan, Italy</p>
+                <p>📞 +39 02 1234 5678</p>
+                <p>✉️ hello&#64;aurafit.com</p>
+                <p>⏰ Mon–Sat · 9am – 7pm</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 AuraFit. All rights reserved.</div>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>
